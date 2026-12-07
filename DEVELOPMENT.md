@@ -60,7 +60,7 @@ python -m pip install -r tools/transit/requirements.txt
 python tools/transit/build_transit.py region-gtfs.zip region.bltransit --name "Region" --source "Data provider and license" --start 20261101 --end 20261130
 ```
 
-以数据源的实际覆盖日期替换示例日期。站点坐标或时刻缺失时，从已核实的来源补齐。编译器检查引用、服务日历、坐标和时间，重新映射 ID，生成带索引、版本和 SHA-256 清单的 SQLite 数据库。构建无需 OTP 二进制、OSM PBF 文件或服务器。正式交付按[交通交付验证](#交通交付验证)检查来源、已填但未纳入包的字段以及 Android 导入和规划结果。项目也提供可选的 [BailongMap 交通数据 skill](.agents/skills/bailongmap-transit/SKILL.md)。
+以数据源的实际覆盖日期替换示例日期。站点坐标或时刻缺失时，从已核实的来源补齐。编译器检查引用、服务日历、坐标和时间，重新映射 ID，生成带索引、版本和 SHA-256 清单的 SQLite 数据库。构建无需 OTP 二进制、OSM PBF 文件或服务器。正式交付按[交通交付验证](#交通交付验证)检查来源、已填但未纳入包的字段以及 Android 导入和规划结果。
 
 ### 包格式与运行时
 
