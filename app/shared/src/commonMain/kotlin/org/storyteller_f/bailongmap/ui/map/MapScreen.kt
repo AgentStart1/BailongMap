@@ -349,7 +349,7 @@ fun MapScreen(
         )
 
         if (immersive && uiState.showUserLocation) trackedProgress?.let { tracked ->
-            mapState.screenLocationFromPosition(Position(tracked.position.longitude, tracked.position.latitude))?.let { offset ->
+            mapState.viewport?.screenLocationFromPosition(Position(tracked.position.longitude, tracked.position.latitude))?.let { offset ->
                 Surface(
                     modifier = Modifier.offset(offset.x - 18.dp, offset.y - 18.dp).size(36.dp)
                         .graphicsLayer { rotationZ = (tracked.bearing - mapState.cameraPosition.bearing).toFloat() },

@@ -1,6 +1,6 @@
 # 开发
 
-使用 JDK 21 和 Android SDK Platform 37.1 构建项目。Android compile SDK 为 37.1，最低 SDK 为 33，目标 SDK 为 37。
+使用 JDK 21 和 Android SDK Platform 37.2 构建项目。Android compile SDK 为 37.2，最低 SDK 为 33，目标 SDK 为 37。
 
 ## 构建运行与测试
 
